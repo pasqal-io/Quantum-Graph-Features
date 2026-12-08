@@ -1,6 +1,6 @@
 # Neutral-Atom Quantum Features as Complementary Structural Encodings for Graph Learning
 
-[![arXiv](https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg)](https://arxiv.org/abs/XXXX.XXXXX)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.08821-b31b1b.svg)](https://arxiv.org/abs/2611.08821)
 
 <p align="center">
   <img src="images/Master-Figure-NeurIPS.png" alt="Pipeline: embed the graph in an atom register, quench and measure correlations, build hybrid RRWP + QGF features, train GNNs and ESA" width="100%">
